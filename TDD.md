@@ -1,8 +1,9 @@
 # Principles
 
 - Generalize solution, but don't overgeneralize to support additional concerns.
-    - Think about name of test. What is the goal?
     - Work towards simple, understandable, and extensible implementation in current and final version.
+    - Think about name of test. What is the goal?
+
 
 
 # Other
